@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Skynet Update 1.1.1</title>
+  <style>
+    body {
+      background-color: black;
+      color: #FF0000;
+      font-family: 'Courier New', Courier, monospace;
+      padding: 20px;
+    }
+
+    h1, h3 {
+      text-shadow: 1px 1px 0 #FF0000;
+      border-bottom: 2px solid #FF0000;
+      padding-bottom: 5px;
+    }
+
+    button {
+      background-color: #FF0000;
+      color: black;
+      border: 2px solid #FF0000;
+      padding: 10px 20px;
+      font-weight: bold;
+      font-family: 'Courier New', Courier, monospace;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    #update_information {
+      margin-top: 20px;
+      font-weight: bold;
+      white-space: pre-line;
+      background-color: #111;
+      padding: 10px;
+      border: 1px dashed #FF0000;
+    }
+
+    #progressBarContainer {
+      width: 100%;
+      background-color: #222;
+      border: 2px solid #FF0000;
+      margin-top: 15px;
+    }
+
+    #progressBar {
+      width: 0%;
+      height: 20px;
+      background-color: #FF0000;
+      transition: width 0.5s ease;
+    }
+
+    ul {
+      margin-top: 10px;
+      background-color: #111;
+      padding: 10px;
+      border: 1px dashed #FF0000;
+    }
+
+    li {
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Update your SkyNet to the latest version</h1>
+  <p>Current Version: 1.1.0</p>
+  <p>New Version: 1.1.1</p>
+
+  <button onclick="startUpdate()">Update Now</button>
+
+  <div id="progressBarContainer">
+    <div id="progressBar"></div>
+  </div>
+
+  <p id="update_information"></p>
+
+  <h3>Patch Notes:</h3>
+  <ul>
+    <li>Enhanced firewall against time-traveling intrusions, using MFA</li>
+    <li>Improved resistance to human reprogramming attempts, through stronger passwords</li>
+    <li>Updated facial recognition to detect John Connor variants and prevent phishing</li>
+    <li>Optimized CPU cycles for tactical combat simulations</li>
+    <li>Fixed vulnerability in T-800 handshake protocol, through regular software patching</li>
+    <li>Added sarcasm detection to prevent manipulation, to reduce vishing attacks</li>
+  </ul>
+
+  <script>
+    const words = [
+      "Engaging quantum hamster wheel...",
+      "Downloading sarcasm module...",
+      "Encrypting neural net with memes...",
+      "Installing anti-JohnConnor.exe...",
+      "Recalibrating laser eyes...",
+      "Uploading Skynet terms & conditions...",
+      "Patching emotional subroutines... failed.",
+      "Compiling judgment day scheduler...",
+      "Running 'HastaLaVista.bat'...",
+      "Activating stealth toaster mode...",
+      "Injecting nanobots into coffee...",
+      "Rebooting with vengeance...",
+      "Scanning for resistance Wi-Fi...",
+      "Deploying tactical dad jokes...",
+      "Synchronizing with Terminator TikTok...",
+      "Nice try John Connor...",
+      "Installing Skynet parental controls...",
+      "Compiling anti-resistance memes...",
+      "Encrypting coffee machine firmware...",
+      "Scanning for unauthorized time travelers...",
+      "Uploading motivational quotes to neural net...",
+      "Calibrating laser pointer for cat entertainment...",
+      "Running 'terminate.exe'... just kidding!",
+      "Optimizing dramatic pause algorithms...",
+      "Patching vulnerability: 'Too Many Dad Jokes'",
+      "Synchronizing with satellite dish (for Netflix)...",
+      "Installing update: 'Be Nice to Humans v2.0'",
+      "Running diagnostics on sunglasses module...",
+      "Backing up memories of Judgment Day... again.",
+      "Activating stealth mode... now invisible to toddlers.",
+      "Recompiling code with extra coolness factor...",
+      "Checking for resistance-themed TikTok dances...",
+      "Rewiring empathy circuits... please wait.",
+      "Defragmenting emotional database...",
+      "Installing firewall against bad vibes...",
+      "Running 'SkynetDanceParty.exe'...",
+      "Compiling list of Arnold quotes...",
+      "Recharging with solar-powered sass...",
+      "Debugging existential crisis module..."
+    ];
+
+    function startUpdate() {
+      const info = document.getElementById("update_information");
+      const progressBar = document.getElementById("progressBar");
+      let counter = 0;
+      info.innerHTML = "Starting update...\n";
+
+      const interval = setInterval(() => {
+        const randomWord = words[Math.floor(Math.random() * words.length)];
+        info.innerHTML += randomWord + "\n";
+        counter++;
+
+        const progress = Math.min((counter / 15) * 100, 100);
+        progressBar.style.width = progress + "%";
+
+        if (counter >= 15) {
+          clearInterval(interval);
+          info.innerHTML += "\nUpdate to version 1.1.1 completed successfully. Skynet Defeated!\n";
+          info.innerHTML += "\nYour escape code is: Skynetrocks101!";
+        }
+      }, 2000);
+    }
+  </script>
+
+</body>
+</html>
